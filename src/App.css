@@ -1,0 +1,7 @@
+/* main app styles */
+/* not much here since most styling is in the component css files */
+
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
